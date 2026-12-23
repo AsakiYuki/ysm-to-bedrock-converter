@@ -1,4 +1,4 @@
-# YSM to Bedrock Converter — Issue Tracker
+# YSM to Bedrock Converter - Issue Tracker
 
 > [!IMPORTANT]
 > **This repository is only a place to report issues.**
