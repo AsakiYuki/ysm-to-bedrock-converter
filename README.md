@@ -1,12 +1,16 @@
 # YSM to Bedrock Converter
 
-YSM to Bedrock Converter is a web tool that takes a [Yes Steve Model](https://modrinth.com/mod/yes-steve-model) (YSM) model and turns it into a resource pack you can use in Minecraft Bedrock Edition. **The tool is completely free to use.**
+YSM to Bedrock Converter is a web tool that takes a [Yes Steve Model](https://modrinth.com/mod/yes-steve-model) (YSM) model and turns it into a resource pack you can use in Minecraft Bedrock Edition. **The tool is completely free to use, and everything runs on your own device.**
 
 **Note: This repository is only used for issue tracking. YSM to Bedrock Converter is closed source, so no source code lives here and pull requests are not accepted.**
 
 ## Why does it exist?
 
 Yes Steve Model is a mod for Minecraft Java Edition that lets players use custom player models with their own animations. Bedrock Edition can't run Java mods, so those models can't be used there directly. This tool exists to bring them to Bedrock players by converting them into a normal Bedrock resource pack, with no mods needed.
+
+## Privacy
+
+Everything is processed locally on your own device. Your models and files are never uploaded to a server, and no personal data is collected.
 
 ## Known Issues
 
@@ -40,15 +44,19 @@ Yes. The website is completely free to use. You don't need to pay for anything t
 
 No. The source code is kept in a private repository and is not publicly available.
 
-**3. Can I send a pull request?**
+**3. Are my models uploaded anywhere?**
+
+No. The conversion runs entirely on your device, so your files never leave it. No data about you or your models is collected.
+
+**4. Can I send a pull request?**
 
 No. This repository only contains this README, so pull requests are not accepted. Please open an issue instead.
 
-**4. Does it work with Actions & Stuff?**
+**5. Does it work with Actions & Stuff?**
 
 (See Known Issues above)
 
-**5. Will other players see my model in multiplayer?**
+**6. Will other players see my model in multiplayer?**
 
 (See Known Issues above)
 
