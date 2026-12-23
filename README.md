@@ -4,7 +4,15 @@
 > **This repository is only a place to report issues.**
 > The YSM to Bedrock Converter is **closed source**. No source code lives here, and pull requests are not accepted.
 
-This repository is the public issue tracker for **YSM to Bedrock Converter**, a tool that converts Yes Steve Model (YSM) models into Minecraft Bedrock Edition resource packs.
+This repository is the public issue tracker for **YSM to Bedrock Converter**.
+
+## What is YSM to Bedrock Converter?
+
+YSM to Bedrock Converter is a web tool that takes a [Yes Steve Model](https://modrinth.com/mod/yes-steve-model) (YSM) model and turns it into a resource pack you can use in Minecraft Bedrock Edition.
+
+## Why does it exist?
+
+Yes Steve Model is a mod for Minecraft Java Edition that lets players use custom player models with their own animations. Bedrock Edition can't run Java mods, so those models can't be used there directly. This tool exists to bring them to Bedrock players by converting them into a normal Bedrock resource pack, with no mods needed.
 
 ## What you can do here
 
