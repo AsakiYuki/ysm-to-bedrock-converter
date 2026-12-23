@@ -59,7 +59,3 @@ YSM to Bedrock Converter is closed source. The source code is not publicly avail
 ## Acknowledgements
 
 Thanks to the creators of [Yes Steve Model](https://modrinth.com/mod/yes-steve-model) for the mod and model format this tool works with.
-
-## Contact
-
-For other questions, visit [asakiyuki.com](https://www.asakiyuki.com) or join the [Discord server](https://www.asakiyuki.com/@discord).
