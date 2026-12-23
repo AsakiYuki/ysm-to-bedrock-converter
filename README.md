@@ -1,6 +1,6 @@
 # YSM to Bedrock Converter
 
-YSM to Bedrock Converter is a web tool that takes a [Yes Steve Model](https://modrinth.com/mod/yes-steve-model) (YSM) model and turns it into a resource pack you can use in Minecraft Bedrock Edition.
+YSM to Bedrock Converter is a web tool that takes a [Yes Steve Model](https://modrinth.com/mod/yes-steve-model) (YSM) model and turns it into a resource pack you can use in Minecraft Bedrock Edition. **The tool is completely free to use.**
 
 **Note: This repository is only used for issue tracking. YSM to Bedrock Converter is closed source, so no source code lives here and pull requests are not accepted.**
 
@@ -32,19 +32,23 @@ When reporting a bug, please include:
 
 ## FAQ
 
-**1. Is YSM to Bedrock Converter open source?**
+**1. Is YSM to Bedrock Converter free?**
+
+Yes. The website is completely free to use. You don't need to pay for anything to convert your models.
+
+**2. Is YSM to Bedrock Converter open source?**
 
 No. The source code is kept in a private repository and is not publicly available.
 
-**2. Can I send a pull request?**
+**3. Can I send a pull request?**
 
 No. This repository only contains this README, so pull requests are not accepted. Please open an issue instead.
 
-**3. Does it work with Actions & Stuff?**
+**4. Does it work with Actions & Stuff?**
 
 (See Known Issues above)
 
-**4. Will other players see my model in multiplayer?**
+**5. Will other players see my model in multiplayer?**
 
 (See Known Issues above)
 
