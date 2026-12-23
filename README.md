@@ -14,6 +14,13 @@ YSM to Bedrock Converter is a web tool that takes a [Yes Steve Model](https://mo
 
 Yes Steve Model is a mod for Minecraft Java Edition that lets players use custom player models with their own animations. Bedrock Edition can't run Java mods, so those models can't be used there directly. This tool exists to bring them to Bedrock players by converting them into a normal Bedrock resource pack, with no mods needed.
 
+## Known issues
+
+- **Not compatible with Actions & Stuff.** Converted packs don't work together with the Actions & Stuff add-on.
+- **Multiplayer models are not supported.** The output is a resource pack, and resource packs are only processed on the client side, so your model can't be synced to other players in multiplayer.
+
+Please don't open new issues for these; they are known limitations.
+
 ## What you can do here
 
 - 🐛 **Report a bug**: something doesn't convert correctly, the tool errors out, or the output pack doesn't work in Bedrock.
