@@ -1,0 +1,29 @@
+# YSM to Bedrock Converter — Issue Tracker
+
+> [!IMPORTANT]
+> **This repository is only a place to report issues.**
+> The YSM to Bedrock Converter is **closed source**. No source code lives here, and pull requests are not accepted.
+
+This repository is the public issue tracker for **YSM to Bedrock Converter**, a tool that converts Yes Steve Model (YSM) models into Minecraft Bedrock Edition resource packs.
+
+## What you can do here
+
+- 🐛 **Report a bug**: something doesn't convert correctly, the tool errors out, or the output pack doesn't work in Bedrock.
+- 💡 **Request a feature**: ideas or improvements for the converter.
+- ❓ **Ask a question** about using the tool.
+
+👉 [Open a new issue](https://github.com/AsakiYuki/ysm-to-bedrock-converter/issues/new)
+
+Before opening one, please [search existing issues](https://github.com/AsakiYuki/ysm-to-bedrock-converter/issues?q=is%3Aissue) to avoid duplicates.
+
+## When reporting a bug, please include
+
+- The tool version you used
+- Your Minecraft Bedrock version and platform (Windows, Android, iOS, console…)
+- The model you tried to convert (or a link to it), if you can share it
+- What you expected to happen and what actually happened
+- Screenshots or error messages, if any
+
+## About the source code
+
+The source code is kept in a private repository and is not published. This repository will only ever contain this README and issue-related files.
